@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # project_2
 
 A new Flutter project.
@@ -15,3 +16,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# my_project2
+This is my second flutter project.
+>>>>>>> 4b9ce57c208943baef354cbdbef441c5633d29db
